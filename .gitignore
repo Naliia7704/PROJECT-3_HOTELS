@@ -1,0 +1,13 @@
+# Исходные данные Kaggle оставляем только на компьютере
+hotels.csv
+hotels_train.csv
+hotels_test.csv
+submission.csv
+
+# Временные файлы Python и Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Локальные настройки VS Code
+.vscode/
