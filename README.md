@@ -14,9 +14,9 @@
 
 В работе использовались данные соревнования Kaggle:
 
-• hotels_train.csv
-• hotels_test.csv
-• submission.csv
+- hotels_train.csv
+- hotels_test.csv
+- submission.csv
 
 ## Целевая переменная:
 
@@ -38,28 +38,28 @@
 
 В ходе работы были созданы следующие признаки:
 
-• review_year
-• review_month
-• review_day
-• review_weekday
-• nights
-• is_leisure_trip
-• is_business_trip
-• is_couple
-• is_solo_traveler
-• is_group
-• is_family
-• hotel_country
-• days_since_review
+- review_year
+- review_month
+- review_day
+- review_weekday
+- nights
+- is_leisure_trip
+- is_business_trip
+- is_couple
+- is_solo_traveler
+- is_group
+- is_family
+- hotel_country
+- days_since_review
 
 ## Используемые технологии
 
-• Python
-• Pandas
-• NumPy
-• Matplotlib
-• Seaborn
-• Scikit-learn
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
 
 ## Результаты
 
@@ -75,17 +75,17 @@ Public Score = 13.62077
 
 590
 
-# Выводы
+## Выводы
 
 В ходе проекта был выполнен полный цикл решения задачи машинного обучения:
 
-• проведён исследовательский анализ данных;
-• выполнена обработка данных;
-• созданы новые признаки;
-• подготовлены данные для обучения модели;
-• обучена модель RandomForestRegressor;
-• проведён анализ важности признаков;
-• получен результат на платформе Kaggle.
+- проведён исследовательский анализ данных;
+- выполнена обработка данных;
+- созданы новые признаки;
+- подготовлены данные для обучения модели;
+- обучена модель RandomForestRegressor;
+- проведён анализ важности признаков;
+- получен результат на платформе Kaggle.
 
 Созданные признаки позволили улучшить качество модели относительно базового решения и получить итоговый результат 13.62077 на платформе Kaggle.
 
